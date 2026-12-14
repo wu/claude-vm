@@ -4,7 +4,7 @@ set -euo pipefail
 export PATH="$PATH:/usr/local/node/bin"
 
 # renovate: datasource=npm depName=renovate
-RENOVATE_VERSION=44.192.2
+RENOVATE_VERSION=45.23.0
 
 sudo env PATH="$PATH" npm install -g "renovate@${RENOVATE_VERSION}"
 
