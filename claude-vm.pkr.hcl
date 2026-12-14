@@ -23,7 +23,7 @@ variable "disk_size_gb" {
 
 variable "cpu_count" {
   type    = number
-  default = 2
+  default = 4
 }
 
 variable "memory_gb" {
